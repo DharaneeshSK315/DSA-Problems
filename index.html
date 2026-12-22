@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TAP Academy - DSA Practice Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="TAP Academy home">
+        <span class="brand-mark">
+          <span>TAP</span>
+          <small>ACADEMY</small>
+        </span>
+        <span class="brand-name">DSA Practice Hub</span>
+      </a>
+
+      <div class="trainer">
+        <strong>Poovizhi VP</strong>
+        <span>Senior Technical Trainer</span>
+      </div>
+
+      <div class="theme-switcher" aria-label="Choose theme">
+        <button class="theme-button active" type="button" data-theme="dark" aria-pressed="true">
+          <span class="theme-icon">◐</span> Dark
+        </button>
+        <button class="theme-button" type="button" data-theme="light" aria-pressed="false">
+          <span class="theme-icon">☼</span> Light
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="#home">Home</a>
+      <span>/</span>
+      <a href="#practice">Practice</a>
+      <span>/</span>
+      <span>Day-wise</span>
+    </nav>
+
+    <section id="practice" class="practice-section">
+      <p class="eyebrow">DAY-WISE PRACTICE</p>
+      <h1>30-day plan</h1>
+      <p class="intro">17 problems a day. Problems inside each topic go from simpler to harder, so solve them in order.</p>
+
+      <div id="days-grid" class="days-grid" aria-label="30-day practice plan"></div>
+    </section>
+
+    <section id="day-detail" class="day-detail" hidden>
+      <div class="detail-heading">
+        <p id="detail-day" class="detail-day">DAY 1 OF 30</p>
+        <div class="detail-title-row">
+          <span id="detail-topic-icon" class="detail-topic-icon">↕</span>
+          <h1 id="detail-title">Data Types &amp; Conditionals</h1>
+        </div>
+        <p id="detail-count" class="detail-count">17 problems</p>
+      </div>
+
+      <label class="problem-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="problem-search-input" type="search" placeholder="Search by number or title" autocomplete="off">
+      </label>
+
+      <div id="problem-list" class="problem-list"></div>
+      <p id="no-results" class="no-results" hidden>No matching problems found.</p>
+
+      <div class="detail-footer">
+        <a id="previous-day-link" href="#practice" class="back-link">← Back to 30-day plan</a>
+        <a id="next-day-link" href="#day-2" class="next-link">Day 2 →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Tap Academy · DSA Practice Hub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
