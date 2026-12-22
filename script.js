@@ -452,6 +452,44 @@ const dayProblems = {
     ["714", "Best Time to Buy and Sell Stock with Transaction Fee", "best-time-to-buy-and-sell-stock-with-transaction-fee"],
     ["62", "Unique Paths", "unique-paths"],
     ["64", "Minimum Path Sum", "minimum-path-sum"]
+  ],
+  21: [
+    ["494", "Target Sum", "target-sum"],
+    ["72", "Edit Distance", "edit-distance"],
+    ["583", "Delete Operation for Two Strings", "delete-operation-for-two-strings"],
+    ["518", "Coin Change II", "coin-change-ii"],
+    ["1043", "Partition Array for Maximum Sum", "partition-array-for-maximum-sum"],
+    ["63", "Unique Paths II", "unique-paths-ii"],
+    ["120", "Triangle", "triangle"],
+    ["931", "Minimum Falling Path Sum", "minimum-falling-path-sum"],
+    ["1277", "Count Square Submatrices with All Ones", "count-square-submatrices-with-all-ones"],
+    ["1641", "Count Sorted Vowel Strings", "count-sorted-vowel-strings"],
+    ["704", "Binary Search", "binary-search"],
+    ["374", "Guess Number Higher or Lower", "guess-number-higher-or-lower"],
+    ["278", "First Bad Version", "first-bad-version"],
+    ["744", "Find Smallest Letter Greater Than Target", "find-smallest-letter-greater-than-target"],
+    ["1351", "Count Negative Numbers in a Sorted Matrix", "count-negative-numbers-in-a-sorted-matrix"],
+    ["2529", "Max Count of Positive Integer and Negative Integer", "maximum-count-of-positive-integer-and-negative-integer"],
+    ["1539", "Kth Missing Positive Number", "kth-missing-positive-number"]
+  ],
+  22: [
+    ["875", "Koko Eating Bananas", "koko-eating-bananas"],
+    ["162", "Find Peak Element", "find-peak-element"],
+    ["1011", "Capacity To Ship Packages Within D Days", "capacity-to-ship-packages-within-d-days"],
+    ["1283", "Find the Smallest Divisor Given a Threshold", "find-the-smallest-divisor-given-a-threshold"],
+    ["2226", "Maximum Candies Allocated to K Children", "maximum-candies-allocated-to-k-children"],
+    ["1299", "Replace Elements with Greatest Element on Right Side", "replace-elements-with-greatest-element-on-right-side"],
+    ["2379", "Min Recolors to Get K Consecutive Black Blocks", "minimum-recolors-to-get-k-consecutive-black-blocks"],
+    ["1984", "Min Difference Between Highest and Lowest of K Scores", "minimum-difference-between-highest-and-lowest-of-k-scores"],
+    ["1200", "Minimum Absolute Difference", "minimum-absolute-difference"],
+    ["189", "Rotate Array", "rotate-array"],
+    ["3", "Longest Substring Without Repeating Characters", "longest-substring-without-repeating-characters"],
+    ["912", "Sort an Array", "sort-an-array"],
+    ["1749", "Maximum Absolute Sum of Any Subarray", "maximum-absolute-sum-of-any-subarray"],
+    ["867", "Transpose Matrix", "transpose-matrix"],
+    ["1380", "Lucky Numbers in a Matrix", "lucky-numbers-in-a-matrix"],
+    ["1572", "Matrix Diagonal Sum", "matrix-diagonal-sum"],
+    ["566", "Reshape the Matrix", "reshape-the-matrix"]
   ]
 };
 
